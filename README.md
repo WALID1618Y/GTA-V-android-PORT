@@ -14,6 +14,13 @@ A native Android launcher and engine runtime for Grand Theft Auto V, engineered 
 
 ---
 
+## 📲 Download & Installation
+
+### Direct Download Link
+👉 **[Download GTAV_Android](https://github.com/WALID1618Y/GTA-V-android-PORT/releases/tag/Grand-V)**
+
+--
+
 ## 🎮 Key Features
 
 * **High-Performance Native Architecture**: Custom native engine compiled natively for 64-bit `arm64-v8a` target architecture with optimized memory management.
@@ -25,13 +32,6 @@ A native Android launcher and engine runtime for Grand Theft Auto V, engineered 
 * **Zero-Touch HUD Auto-Hide**: On-screen touch buttons automatically fade away when a gamepad is connected for a pure console experience, and instantly restore if the controller disconnects or screen is touched.
 * **Rolling Extraction Downloader**: Integrated background downloader service that safely verifies disk space and streams asset chunks efficiently.
 * **Modern Android 14 Hardening**: Follows the principle of least privilege, using Android scoped storage (`getExternalFilesDir`) without requiring excessive storage permissions.
-
----
-
-## 📲 Download & Installation
-
-### Direct Download Link
-👉 **[Download GTAV_Android_v4.4.0_arm64.apk](https://github.com/WALID1618Y/GTA-V-android-PORT/releases/tag/Grand-V)**
 
 ---
 
